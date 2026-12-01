@@ -11,15 +11,18 @@
   --color-border: #e2e8f0;
 
   /* Spacing */
-  --spacing-card: 1.5rem;
+  --spacing-card: 3rem;
   --spacing-section: 2rem;
 
   /* Border Radius */
-  --radius-card: 0.75rem;
+  --radius-card: 3rem;
   --radius-btn: 0.5rem;
   --radius-input: 0.5rem;
 
   /* Typography */
   --text-title: 1.5rem;
   --text-body: 1rem;
+
+  /* Shadows */
+  --shadow-card: 0 24px 50px -12px rgba(15, 23, 42, 0.14), 0 0 0 1px rgba(37, 99, 235, 0.12);
 }
